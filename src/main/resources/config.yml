@@ -1,0 +1,6 @@
+prefix: "&8[&aWatones&8]"
+fly-disabled-message: "&cNo puedes volar en esta zona PvP."
+blocked-regions:
+  - pot
+  - mace
+  - crystal
